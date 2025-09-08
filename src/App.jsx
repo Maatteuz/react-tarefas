@@ -8,6 +8,7 @@ const App = () => {
   return (
     <div className={darkMode ? "dark" : ""}>
       <Header setDarkMode={setDarkMode} />
+      
     </div>
   );
 }
